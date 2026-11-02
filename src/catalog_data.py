@@ -111,14 +111,14 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
       "Architecture full-stack Next.js avec base de données PostgreSQL via Drizzle ORM"
     ],
     "latest_summary": "Intégration de l'authentification Google (Account Chooser GIS), compatibilité SSO AppHub (?google_user) et optimisations ESLint.",
-    "last_updated": "2026-10-25T12:07:00+01:00",
+    "last_updated": "2026-10-25T11:07:00Z",
     "commits": [
       {
         "sha": "df278dc",
         "full_sha": "df278dcc83dc423121c016c10abf9fdadeacafe0",
         "message": "feat(auth): ajout du SSO AppHub (?google_user), Google Account Chooser (GIS) et nettoyage ESLint",
         "author": "TheBigBad31",
-        "date": "2026-10-25T12:07:00+01:00",
+        "date": "2026-10-25T11:07:00Z",
         "url": "https://github.com/TheBigBad31/CogniStim/commit/df278dcc83dc423121c016c10abf9fdadeacafe0"
       },
       {
@@ -126,7 +126,7 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
         "full_sha": "f8bd2e462334a85a52a7805f8c71af1458330df4",
         "message": "Ajout d'un parametre Linearité pour le Labyrinthe de lettres",
         "author": "TheBigBad31",
-        "date": "2026-10-09T18:32:05+02:00",
+        "date": "2026-10-09T16:32:05Z",
         "url": "https://github.com/TheBigBad31/CogniStim/commit/f8bd2e462334a85a52a7805f8c71af1458330df4"
       },
       {
@@ -134,7 +134,7 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
         "full_sha": "bc7a80e4f76945fd7163fd603f0b44ece98f6293",
         "message": "Initial commit: CogniStim Next.js project",
         "author": "TheBigBad31",
-        "date": "2026-10-05T11:46:26+02:00",
+        "date": "2026-10-05T09:46:26Z",
         "url": "https://github.com/TheBigBad31/CogniStim/commit/bc7a80e4f76945fd7163fd603f0b44ece98f6293"
       }
     ]
@@ -169,14 +169,14 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
       "Provocations et réactions dynamiques des boss extraterrestres générées par IA"
     ],
     "latest_summary": "Intégration du service d'authentification Google (Account Chooser) et synchronisation SSO AppHub (?google_user).",
-    "last_updated": "2026-10-25T11:59:53+01:00",
+    "last_updated": "2026-10-25T10:59:53Z",
     "commits": [
       {
         "sha": "c22684b",
         "full_sha": "c22684b11a5ed9bed5b8e69412270587a1ed0eb5",
         "message": "feat(auth): integration du service d'authentification Google (Account Chooser) et SSO AppHub (?google_user=)",
         "author": "TheBigBad31",
-        "date": "2026-10-25T11:59:53+01:00",
+        "date": "2026-10-25T10:59:53Z",
         "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/c22684b11a5ed9bed5b8e69412270587a1ed0eb5"
       },
       {
@@ -184,7 +184,7 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
         "full_sha": "633653a532f4e34f3bd3fdb84a8f0c8a7fcfbc62",
         "message": "Integration des 12 nouveaux visuels HD PNG Gemini pour toute l'armada ennemie Style 2",
         "author": "TheBigBad31",
-        "date": "2026-08-02T22:19:00+02:00",
+        "date": "2026-08-02T20:19:00Z",
         "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/633653a532f4e34f3bd3fdb84a8f0c8a7fcfbc62"
       },
       {
@@ -192,7 +192,7 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
         "full_sha": "cc856512776706d2c6d2d393c65fc7c22791e2a1",
         "message": "Integration du visuel HD officiel pour le vaisseau ennemi SCOUT avec filtre de transparence automatique",
         "author": "TheBigBad31",
-        "date": "2026-08-02T20:33:49+02:00",
+        "date": "2026-08-02T18:33:49Z",
         "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/cc856512776706d2c6d2d393c65fc7c22791e2a1"
       },
       {
@@ -200,7 +200,7 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
         "full_sha": "a78dac599a08c4103d9311497d4b0ff00743bd67",
         "message": "Preparation de l'architecture d'integration des images HD PNG d'ennemis et de la liste complete des prompts Style 2",
         "author": "TheBigBad31",
-        "date": "2026-08-02T20:00:14+02:00",
+        "date": "2026-08-02T18:00:14Z",
         "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/a78dac599a08c4103d9311497d4b0ff00743bd67"
       },
       {
@@ -208,7 +208,7 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
         "full_sha": "2a848cf81cb7387d842e9d4221ac903cab3a239e",
         "message": "Integration du moteur HD Cyber-Militaire pour la flotte ennemie conforme a la charte officielle Style 2",
         "author": "TheBigBad31",
-        "date": "2026-08-02T19:58:04+02:00",
+        "date": "2026-08-02T17:58:04Z",
         "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/2a848cf81cb7387d842e9d4221ac903cab3a239e"
       },
       {
@@ -216,7 +216,7 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
         "full_sha": "dd2a69c85cc4b7cff740d65471ecd7f48fbe852c",
         "message": "Nettoyage du code obsolete de generation matricielle de vaisseaux au profit du moteur HD PNG",
         "author": "TheBigBad31",
-        "date": "2026-08-02T19:43:36+02:00",
+        "date": "2026-08-02T17:43:36Z",
         "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/dd2a69c85cc4b7cff740d65471ecd7f48fbe852c"
       }
     ]
@@ -250,14 +250,14 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
       "Dialogues et événements narratifs immersifs générés via Google GenAI"
     ],
     "latest_summary": "Intégration de l'authentification Google (Account Chooser) et synchronisation SSO AppHub (?google_user).",
-    "last_updated": "2026-10-25T11:46:18+01:00",
+    "last_updated": "2026-10-25T10:46:18Z",
     "commits": [
       {
         "sha": "73f13cc",
         "full_sha": "73f13cc509737afdefca509c11e66d2c308b6e6c",
         "message": "feat(auth): ajout du SSO AppHub (?google_user) et Google Account Chooser",
         "author": "TheBigBad31",
-        "date": "2026-10-25T11:46:18+01:00",
+        "date": "2026-10-25T10:46:18Z",
         "url": "https://github.com/TheBigBad31/ElvishScout/commit/73f13cc509737afdefca509c11e66d2c308b6e6c"
       },
       {
@@ -265,7 +265,7 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
         "full_sha": "748ca2e777ebacbed7fc9a4455b47134654ed2ee",
         "message": "feat: implement CellContent component to render game tile visual states and metadata badges",
         "author": "TheBigBad31",
-        "date": "2026-08-01T07:53:31+02:00",
+        "date": "2026-08-01T05:53:31Z",
         "url": "https://github.com/TheBigBad31/ElvishScout/commit/748ca2e777ebacbed7fc9a4455b47134654ed2ee"
       },
       {
@@ -273,7 +273,7 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
         "full_sha": "d58c88e2b3426cdbacfc51b5fa1c8982a3f868a5",
         "message": "Nerf fleur de gaia",
         "author": "TheBigBad31",
-        "date": "2026-08-01T07:49:02+02:00",
+        "date": "2026-08-01T05:49:02Z",
         "url": "https://github.com/TheBigBad31/ElvishScout/commit/d58c88e2b3426cdbacfc51b5fa1c8982a3f868a5"
       },
       {
@@ -281,7 +281,7 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
         "full_sha": "88a5dfde6cc54a88450e50ed66e020632293b966",
         "message": "nb gobelin Header",
         "author": "TheBigBad31",
-        "date": "2026-07-31T13:19:51+02:00",
+        "date": "2026-07-31T11:19:51Z",
         "url": "https://github.com/TheBigBad31/ElvishScout/commit/88a5dfde6cc54a88450e50ed66e020632293b966"
       },
       {
@@ -289,7 +289,7 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
         "full_sha": "9b5512e52b14a595ad53295861784c0cd906e5de",
         "message": "Indicateur de gobelin par niveau",
         "author": "TheBigBad31",
-        "date": "2026-07-31T12:22:52+02:00",
+        "date": "2026-07-31T10:22:52Z",
         "url": "https://github.com/TheBigBad31/ElvishScout/commit/9b5512e52b14a595ad53295861784c0cd906e5de"
       },
       {
@@ -297,7 +297,7 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
         "full_sha": "12b757ca6f7f1593a0c434379434e60fc2cd7954",
         "message": "Mandragore root upgrade",
         "author": "TheBigBad31",
-        "date": "2026-07-30T19:39:32+02:00",
+        "date": "2026-07-30T17:39:32Z",
         "url": "https://github.com/TheBigBad31/ElvishScout/commit/12b757ca6f7f1593a0c434379434e60fc2cd7954"
       }
     ]
@@ -337,55 +337,55 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
       "Architecture PWA responsive Mobile-First déployée sur Vercel Serverless avec fallback de données garanti"
     ],
     "latest_summary": "Visualisations biométriques avancées, hypnogramme RingConn, passerelle Android Health Connect et résilience Vercel Serverless (BALI-72, 73, 74).",
-    "last_updated": "2026-10-25T19:14:21+01:00",
+    "last_updated": "2026-11-01T15:39:21Z",
     "commits": [
       {
-        "sha": "2383aed",
-        "full_sha": "2383aedfe837306b446d01992ebedbb466e56a79",
-        "message": "fix(crypto): fallback securise de cle de chiffrement pour initialisation Vercel Serverless (BALI-74)",
+        "sha": "27fc562",
+        "full_sha": "27fc5621db095e3a23e3aa525236804d71233141",
+        "message": "feat(vitaltrack): integration retours Sebastien IoT, UX et navigation (BALI-146, BALI-141..145)",
         "author": "TheBigBad31",
-        "date": "2026-10-25T19:14:21+01:00",
-        "url": "https://github.com/TheBigBad31/VitalTrack/commit/2383aedfe837306b446d01992ebedbb466e56a79"
+        "date": "2026-11-01T15:39:21Z",
+        "url": "https://github.com/TheBigBad31/VitalTrack/commit/27fc5621db095e3a23e3aa525236804d71233141"
       },
       {
-        "sha": "91cff7a",
-        "full_sha": "91cff7aa636567314ead15d60b25239c7c9f20a8",
-        "message": "fix(deps): ajouter httpx aux dependances de production pour Vercel Serverless (BALI-74)",
+        "sha": "447bbc9",
+        "full_sha": "447bbc94fcf22cddb62b9cced98d47f732fb9f47",
+        "message": "update: replace error-raising with deterministic fallbacks in production tests (BALI-125, BALI-139)",
         "author": "TheBigBad31",
-        "date": "2026-10-25T18:51:22+01:00",
-        "url": "https://github.com/TheBigBad31/VitalTrack/commit/91cff7aa636567314ead15d60b25239c7c9f20a8"
+        "date": "2026-10-31T20:49:46Z",
+        "url": "https://github.com/TheBigBad31/VitalTrack/commit/447bbc94fcf22cddb62b9cced98d47f732fb9f47"
       },
       {
-        "sha": "5403e8a",
-        "full_sha": "5403e8a59e35dbe5db2cc4a8a4f99727e448d182",
-        "message": "Merge remote-tracking branch 'origin/agent/ing-nieur-iot-sant-apps-biom-t/27df5a548ee2' into agent/mike/d3e80a4a6316",
+        "sha": "157b517",
+        "full_sha": "157b51736b86eb690fa5698c83456dcfe6b66344",
+        "message": "feat: add deterministic secure fallbacks for JWT_SECRET and DATA_ENCRYPTION_KEY in production (BALI-125, BALI-139)",
         "author": "TheBigBad31",
-        "date": "2026-10-25T18:35:26+01:00",
-        "url": "https://github.com/TheBigBad31/VitalTrack/commit/5403e8a59e35dbe5db2cc4a8a4f99727e448d182"
+        "date": "2026-10-31T20:46:11Z",
+        "url": "https://github.com/TheBigBad31/VitalTrack/commit/157b51736b86eb690fa5698c83456dcfe6b66344"
       },
       {
-        "sha": "6ed3b1d",
-        "full_sha": "6ed3b1de6ddedc68404ad613c89ab9be46f3532f",
-        "message": "feat(ui): visualisations biometriques avancees, anneaux d'objectifs, hypnogramme RingConn, FC 24h, tendances HRV et correlations (BALI-73)",
+        "sha": "5ecd357",
+        "full_sha": "5ecd357171082ac8dbe84f66100104278ecd679d",
+        "message": "feat: implement reusable GitHub Actions workflows and update ci.yml for VitalTrack CI/CD",
         "author": "TheBigBad31",
-        "date": "2026-10-25T18:09:26+01:00",
-        "url": "https://github.com/TheBigBad31/VitalTrack/commit/6ed3b1de6ddedc68404ad613c89ab9be46f3532f"
+        "date": "2026-10-31T16:40:51Z",
+        "url": "https://github.com/TheBigBad31/VitalTrack/commit/5ecd357171082ac8dbe84f66100104278ecd679d"
       },
       {
-        "sha": "d2d88bb",
-        "full_sha": "d2d88bb8c9b5fd8a3ef92c091c8f414cdf009392",
-        "message": "Merge remote-tracking branch 'origin/agent/chef-de-projet-vitaltrack/e1abbed639f1' into agent/designer-ux-ui-web-desktop/35914e677c01",
+        "sha": "75a1120",
+        "full_sha": "75a1120a808eeea9c75690003e1172e1e7a9be51",
+        "message": "fix(quality): journaliser et cibler les except Exception silencieux (BALI-128)",
         "author": "TheBigBad31",
-        "date": "2026-10-25T17:49:02+01:00",
-        "url": "https://github.com/TheBigBad31/VitalTrack/commit/d2d88bb8c9b5fd8a3ef92c091c8f414cdf009392"
+        "date": "2026-10-31T16:38:10Z",
+        "url": "https://github.com/TheBigBad31/VitalTrack/commit/75a1120a808eeea9c75690003e1172e1e7a9be51"
       },
       {
-        "sha": "ede9fec",
-        "full_sha": "ede9fec656e74002192a384911839012345591f5",
-        "message": "feat(iot): passerelle Android gratuite Health Connect vers webhook securise VitalTrack (RingConn & Xiaomi)",
+        "sha": "00bbcca",
+        "full_sha": "00bbcca4e711d4072df748d58ac5b1a416c01ba6",
+        "message": "fix(security): durcir le hachage des mots de passe PBKDF2 600k et prehash bcrypt SHA256 (BALI-129)",
         "author": "TheBigBad31",
-        "date": "2026-10-25T17:11:24+01:00",
-        "url": "https://github.com/TheBigBad31/VitalTrack/commit/ede9fec656e74002192a384911839012345591f5"
+        "date": "2026-10-31T16:35:37Z",
+        "url": "https://github.com/TheBigBad31/VitalTrack/commit/00bbcca4e711d4072df748d58ac5b1a416c01ba6"
       }
     ]
   },
