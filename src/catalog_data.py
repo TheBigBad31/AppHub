@@ -37,47 +37,55 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
       "Suivi des rendements passifs (Staking Kraken & Fixed Terms Nexo, calcul APY en direct)"
     ],
     "latest_summary": "Intégration du calibrage des alertes, profils de dashboard 1-clic, pipelines CI/CD et déploiement Vercel Serverless.",
-    "last_updated": "2026-10-19T10:04:43Z",
+    "last_updated": "2026-11-02T20:50:18Z",
     "commits": [
       {
-        "sha": "0fe84cf",
-        "full_sha": "0fe84cf7d9958e57b8e1344f34206cbcdfdeab66",
-        "message": "feat(auth): ecran Google Choisir un compte, resilience au clic et fallback localStorage",
+        "sha": "f6fa42c",
+        "full_sha": "f6fa42cb777d6f58847ac1edf8a333bc842df645",
+        "message": "test(dashboard): ajouter test de non-régression syntaxe JS et handlers navigation (BALI-178)",
         "author": "TheBigBad31",
-        "date": "2026-10-19T10:04:43Z",
-        "url": "https://github.com/TheBigBad31/CryptoPlatform/commit/0fe84cf7d9958e57b8e1344f34206cbcdfdeab66"
+        "date": "2026-11-02T20:50:18Z",
+        "url": "https://github.com/TheBigBad31/CryptoPlatform/commit/f6fa42cb777d6f58847ac1edf8a333bc842df645"
       },
       {
-        "sha": "0b4427e",
-        "full_sha": "0b4427e2c110806a61647e414fb108b474a59216",
-        "message": "feat(auth): ajout de l'authentification Google Sign-In (OAuth2 / GIS) et persistance des preferences",
+        "sha": "d04fad8",
+        "full_sha": "d04fad826f5d2b0c69b816c4dc53fb14ca98ac44",
+        "message": "fix(ui): corriger l'erreur de syntaxe JS bloquant Google Sign-In et la navigation (BALI-178)",
         "author": "TheBigBad31",
-        "date": "2026-10-19T07:31:55Z",
-        "url": "https://github.com/TheBigBad31/CryptoPlatform/commit/0b4427e2c110806a61647e414fb108b474a59216"
+        "date": "2026-11-02T20:45:32Z",
+        "url": "https://github.com/TheBigBad31/CryptoPlatform/commit/d04fad826f5d2b0c69b816c4dc53fb14ca98ac44"
       },
       {
-        "sha": "75f9dbc",
-        "full_sha": "75f9dbc910e183ab074127f4f0120dd62de7d3b1",
-        "message": "feat(stage-4): Calibrage des paramètres d'alertes, profils de dashboard 1-clic et audit d'opportunités (BALI-7)",
+        "sha": "e1d9552",
+        "full_sha": "e1d9552c6421f4f8ff11b459b582443fa2a48941",
+        "message": "feat(db): support PostgreSQL Neon via DATABASE_URL with connection pooling and fail-fast Vercel config (BALI-177)",
         "author": "TheBigBad31",
-        "date": "2026-10-18T13:16:09Z",
-        "url": "https://github.com/TheBigBad31/CryptoPlatform/commit/75f9dbc910e183ab074127f4f0120dd62de7d3b1"
+        "date": "2026-11-02T17:32:14Z",
+        "url": "https://github.com/TheBigBad31/CryptoPlatform/commit/e1d9552c6421f4f8ff11b459b582443fa2a48941"
       },
       {
-        "sha": "7290556",
-        "full_sha": "7290556e57573532ed295887006f40b9c62992a0",
-        "message": "feat(ci-cd): Add GitHub Actions CI/CD workflows and complete Vercel documentation (BALI-8)",
+        "sha": "564cb86",
+        "full_sha": "564cb8634c7976bad5391fb0353bec8f80d3c7e8",
+        "message": "fix(dashboard): synchronisation static/index.html et tests automatises pour L5 dropdowns/empty-state (BALI-173)",
         "author": "TheBigBad31",
-        "date": "2026-10-18T08:49:18Z",
-        "url": "https://github.com/TheBigBad31/CryptoPlatform/commit/7290556e57573532ed295887006f40b9c62992a0"
+        "date": "2026-11-02T16:45:17Z",
+        "url": "https://github.com/TheBigBad31/CryptoPlatform/commit/564cb8634c7976bad5391fb0353bec8f80d3c7e8"
       },
       {
-        "sha": "c6a8c5e",
-        "full_sha": "c6a8c5edf4dd3b3a787b1bd610748e409243c7ec",
-        "message": "feat(stage-3): Dashboards interactifs paramétrables, connecteurs multi-comptes, alertes WhatsApp et déploiement Vercel",
+        "sha": "51361b8",
+        "full_sha": "51361b818333e5fdcf2e4a63e51025c7931be620",
+        "message": "BALI-173 L5: dynamic dropdowns (/api/assets /api/accounts /api/wallets), empty-state guidance, tests pass",
         "author": "TheBigBad31",
-        "date": "2026-10-18T08:45:09Z",
-        "url": "https://github.com/TheBigBad31/CryptoPlatform/commit/c6a8c5edf4dd3b3a787b1bd610748e409243c7ec"
+        "date": "2026-11-02T16:39:35Z",
+        "url": "https://github.com/TheBigBad31/CryptoPlatform/commit/51361b818333e5fdcf2e4a63e51025c7931be620"
+      },
+      {
+        "sha": "dca1cee",
+        "full_sha": "dca1cee4cd6cfe1cc17db9256325d5c01a79b671",
+        "message": "BALI-176 L6 : BaseConnector consolidé, CcxtConnector lecture seule (clés chiffrées), Wallet/Onchain multi-chaînes (Polygon, Arbitrum, Base, Cosmos, Cardano). Tests 48 pass.",
+        "author": "TheBigBad31",
+        "date": "2026-11-02T16:39:58Z",
+        "url": "https://github.com/TheBigBad31/CryptoPlatform/commit/dca1cee4cd6cfe1cc17db9256325d5c01a79b671"
       }
     ]
   },
@@ -169,55 +177,55 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
       "Provocations et réactions dynamiques des boss extraterrestres générées par IA"
     ],
     "latest_summary": "Intégration du service d'authentification Google (Account Chooser) et synchronisation SSO AppHub (?google_user).",
-    "last_updated": "2026-10-25T10:59:53Z",
+    "last_updated": "2026-11-14T14:56:13Z",
     "commits": [
       {
-        "sha": "c22684b",
-        "full_sha": "c22684b11a5ed9bed5b8e69412270587a1ed0eb5",
-        "message": "feat(auth): integration du service d'authentification Google (Account Chooser) et SSO AppHub (?google_user=)",
+        "sha": "f0b29d4",
+        "full_sha": "f0b29d4b465098e8ed79782ead7272b84728cd4e",
+        "message": "feat(devops): clean index.html and setup CI GitHub Actions (BALI-272)",
         "author": "TheBigBad31",
-        "date": "2026-10-25T10:59:53Z",
-        "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/c22684b11a5ed9bed5b8e69412270587a1ed0eb5"
+        "date": "2026-11-14T14:56:13Z",
+        "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/f0b29d4b465098e8ed79782ead7272b84728cd4e"
       },
       {
-        "sha": "633653a",
-        "full_sha": "633653a532f4e34f3bd3fdb84a8f0c8a7fcfbc62",
-        "message": "Integration des 12 nouveaux visuels HD PNG Gemini pour toute l'armada ennemie Style 2",
+        "sha": "7fb013f",
+        "full_sha": "7fb013f7ea79237a42f63b5fbea6c8a544f6ff70",
+        "message": "merge: integrate BALI-270 and BALI-268 features",
         "author": "TheBigBad31",
-        "date": "2026-08-02T20:19:00Z",
-        "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/633653a532f4e34f3bd3fdb84a8f0c8a7fcfbc62"
+        "date": "2026-11-14T14:54:37Z",
+        "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/7fb013f7ea79237a42f63b5fbea6c8a544f6ff70"
       },
       {
-        "sha": "cc85651",
-        "full_sha": "cc856512776706d2c6d2d393c65fc7c22791e2a1",
-        "message": "Integration du visuel HD officiel pour le vaisseau ennemi SCOUT avec filtre de transparence automatique",
+        "sha": "9194b10",
+        "full_sha": "9194b10be19d9542f9fefa1432b24950c4a62eac",
+        "message": "merge: BALI-271 (High scores localStorage & Hall of Fame UI)",
         "author": "TheBigBad31",
-        "date": "2026-08-02T18:33:49Z",
-        "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/cc856512776706d2c6d2d393c65fc7c22791e2a1"
+        "date": "2026-11-14T14:46:04Z",
+        "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/9194b10be19d9542f9fefa1432b24950c4a62eac"
       },
       {
-        "sha": "a78dac5",
-        "full_sha": "a78dac599a08c4103d9311497d4b0ff00743bd67",
-        "message": "Preparation de l'architecture d'integration des images HD PNG d'ennemis et de la liste complete des prompts Style 2",
+        "sha": "8e6cbfa",
+        "full_sha": "8e6cbfa72e8eb6b30923d914aa63fd8a14c1cb1c",
+        "message": "merge: BALI-269",
         "author": "TheBigBad31",
-        "date": "2026-08-02T18:00:14Z",
-        "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/a78dac599a08c4103d9311497d4b0ff00743bd67"
+        "date": "2026-11-14T14:43:45Z",
+        "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/8e6cbfa72e8eb6b30923d914aa63fd8a14c1cb1c"
       },
       {
-        "sha": "2a848cf",
-        "full_sha": "2a848cf81cb7387d842e9d4221ac903cab3a239e",
-        "message": "Integration du moteur HD Cyber-Militaire pour la flotte ennemie conforme a la charte officielle Style 2",
+        "sha": "0b581ec",
+        "full_sha": "0b581ecf0c285d41a6edbb53c92e3ad06a029784",
+        "message": "merge: BALI-267 (Zero-alloc, POO Aliens, Vitest)",
         "author": "TheBigBad31",
-        "date": "2026-08-02T17:58:04Z",
-        "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/2a848cf81cb7387d842e9d4221ac903cab3a239e"
+        "date": "2026-11-14T14:41:27Z",
+        "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/0b581ecf0c285d41a6edbb53c92e3ad06a029784"
       },
       {
-        "sha": "dd2a69c",
-        "full_sha": "dd2a69c85cc4b7cff740d65471ecd7f48fbe852c",
-        "message": "Nettoyage du code obsolete de generation matricielle de vaisseaux au profit du moteur HD PNG",
+        "sha": "7b8a19e",
+        "full_sha": "7b8a19e6c126f3cf759c9fea3e9ac6a589067821",
+        "message": "merge: BALI-266",
         "author": "TheBigBad31",
-        "date": "2026-08-02T17:43:36Z",
-        "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/dd2a69c85cc4b7cff740d65471ecd7f48fbe852c"
+        "date": "2026-11-14T14:41:02Z",
+        "url": "https://github.com/TheBigBad31/GalaxyDefenders/commit/7b8a19e6c126f3cf759c9fea3e9ac6a589067821"
       }
     ]
   },
@@ -250,55 +258,55 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
       "Dialogues et événements narratifs immersifs générés via Google GenAI"
     ],
     "latest_summary": "Intégration de l'authentification Google (Account Chooser) et synchronisation SSO AppHub (?google_user).",
-    "last_updated": "2026-10-25T10:46:18Z",
+    "last_updated": "2026-11-21T09:30:13Z",
     "commits": [
       {
-        "sha": "73f13cc",
-        "full_sha": "73f13cc509737afdefca509c11e66d2c308b6e6c",
-        "message": "feat(auth): ajout du SSO AppHub (?google_user) et Google Account Chooser",
+        "sha": "e04cbdb",
+        "full_sha": "e04cbdb3de5edff171e60d0f1731469873d657f9",
+        "message": "merge: integration complete Stages 1 a 4 (BALI-279, BALI-280, BALI-281, BALI-282, BALI-283, BALI-284)",
         "author": "TheBigBad31",
-        "date": "2026-10-25T10:46:18Z",
-        "url": "https://github.com/TheBigBad31/ElvishScout/commit/73f13cc509737afdefca509c11e66d2c308b6e6c"
+        "date": "2026-11-21T09:30:13Z",
+        "url": "https://github.com/TheBigBad31/ElvishScout/commit/e04cbdb3de5edff171e60d0f1731469873d657f9"
       },
       {
-        "sha": "748ca2e",
-        "full_sha": "748ca2e777ebacbed7fc9a4455b47134654ed2ee",
-        "message": "feat: implement CellContent component to render game tile visual states and metadata badges",
+        "sha": "c7af4d7",
+        "full_sha": "c7af4d73f6a48173aee4c3e530b05b1d86ab8925",
+        "message": "fix(types): deduplicate sealedChestId and support overload signatures in getLevelConfig",
         "author": "TheBigBad31",
-        "date": "2026-08-01T05:53:31Z",
-        "url": "https://github.com/TheBigBad31/ElvishScout/commit/748ca2e777ebacbed7fc9a4455b47134654ed2ee"
+        "date": "2026-11-21T09:30:08Z",
+        "url": "https://github.com/TheBigBad31/ElvishScout/commit/c7af4d73f6a48173aee4c3e530b05b1d86ab8925"
       },
       {
-        "sha": "d58c88e",
-        "full_sha": "d58c88e2b3426cdbacfc51b5fa1c8982a3f868a5",
-        "message": "Nerf fleur de gaia",
+        "sha": "553ef23",
+        "full_sha": "553ef2350887ce620595ff8c669e5c50e771bcc4",
+        "message": "merge: BALI-284 Stage 4 codex & seed & ascensions",
         "author": "TheBigBad31",
-        "date": "2026-08-01T05:49:02Z",
-        "url": "https://github.com/TheBigBad31/ElvishScout/commit/d58c88e2b3426cdbacfc51b5fa1c8982a3f868a5"
+        "date": "2026-11-21T09:28:09Z",
+        "url": "https://github.com/TheBigBad31/ElvishScout/commit/553ef2350887ce620595ff8c669e5c50e771bcc4"
       },
       {
-        "sha": "88a5dfd",
-        "full_sha": "88a5dfde6cc54a88450e50ed66e020632293b966",
-        "message": "nb gobelin Header",
+        "sha": "1b29e74",
+        "full_sha": "1b29e74dde10ad44b09a76482e113f4dbfd451c5",
+        "message": "merge: BALI-283 Stage 3 biomes",
         "author": "TheBigBad31",
-        "date": "2026-07-31T11:19:51Z",
-        "url": "https://github.com/TheBigBad31/ElvishScout/commit/88a5dfde6cc54a88450e50ed66e020632293b966"
+        "date": "2026-11-21T09:25:37Z",
+        "url": "https://github.com/TheBigBad31/ElvishScout/commit/1b29e74dde10ad44b09a76482e113f4dbfd451c5"
       },
       {
-        "sha": "9b5512e",
-        "full_sha": "9b5512e52b14a595ad53295861784c0cd906e5de",
-        "message": "Indicateur de gobelin par niveau",
+        "sha": "124fcc0",
+        "full_sha": "124fcc0f7904d7026bbb6e4318578458c2cb5f31",
+        "message": "merge: BALI-282 Stage 2 roguelite & camp",
         "author": "TheBigBad31",
-        "date": "2026-07-31T10:22:52Z",
-        "url": "https://github.com/TheBigBad31/ElvishScout/commit/9b5512e52b14a595ad53295861784c0cd906e5de"
+        "date": "2026-11-21T09:24:28Z",
+        "url": "https://github.com/TheBigBad31/ElvishScout/commit/124fcc0f7904d7026bbb6e4318578458c2cb5f31"
       },
       {
-        "sha": "12b757c",
-        "full_sha": "12b757ca6f7f1593a0c434379434e60fc2cd7954",
-        "message": "Mandragore root upgrade",
+        "sha": "5525ede",
+        "full_sha": "5525eded52535b16f7644e94fee1ac0b60dfa575",
+        "message": "merge: BALI-281 sealed chest visual",
         "author": "TheBigBad31",
-        "date": "2026-07-30T17:39:32Z",
-        "url": "https://github.com/TheBigBad31/ElvishScout/commit/12b757ca6f7f1593a0c434379434e60fc2cd7954"
+        "date": "2026-11-21T09:24:04Z",
+        "url": "https://github.com/TheBigBad31/ElvishScout/commit/5525eded52535b16f7644e94fee1ac0b60dfa575"
       }
     ]
   },
@@ -337,55 +345,55 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
       "Architecture PWA responsive Mobile-First déployée sur Vercel Serverless avec fallback de données garanti"
     ],
     "latest_summary": "Visualisations biométriques avancées, hypnogramme RingConn, passerelle Android Health Connect et résilience Vercel Serverless (BALI-72, 73, 74).",
-    "last_updated": "2026-11-01T15:39:21Z",
+    "last_updated": "2026-12-06T10:36:12Z",
     "commits": [
       {
-        "sha": "27fc562",
-        "full_sha": "27fc5621db095e3a23e3aa525236804d71233141",
-        "message": "feat(vitaltrack): integration retours Sebastien IoT, UX et navigation (BALI-146, BALI-141..145)",
+        "sha": "6cfa6e0",
+        "full_sha": "6cfa6e03864af8a3357f98a5740ef548177069cf",
+        "message": "Merge pull request #8 from TheBigBad31/agent/mike/a6694d51b639",
         "author": "TheBigBad31",
-        "date": "2026-11-01T15:39:21Z",
-        "url": "https://github.com/TheBigBad31/VitalTrack/commit/27fc5621db095e3a23e3aa525236804d71233141"
+        "date": "2026-12-06T10:36:12Z",
+        "url": "https://github.com/TheBigBad31/VitalTrack/commit/6cfa6e03864af8a3357f98a5740ef548177069cf"
       },
       {
-        "sha": "447bbc9",
-        "full_sha": "447bbc94fcf22cddb62b9cced98d47f732fb9f47",
-        "message": "update: replace error-raising with deterministic fallbacks in production tests (BALI-125, BALI-139)",
+        "sha": "ddb2b26",
+        "full_sha": "ddb2b2603bedc7402f382a46fcb2e63c15490ee0",
+        "message": "fix: resolve PR #5 (BALI-345), backend regressions, vitest & CI startup_failure (BALI-341)",
         "author": "TheBigBad31",
-        "date": "2026-10-31T20:49:46Z",
-        "url": "https://github.com/TheBigBad31/VitalTrack/commit/447bbc94fcf22cddb62b9cced98d47f732fb9f47"
+        "date": "2026-12-06T10:35:54Z",
+        "url": "https://github.com/TheBigBad31/VitalTrack/commit/ddb2b2603bedc7402f382a46fcb2e63c15490ee0"
       },
       {
-        "sha": "157b517",
-        "full_sha": "157b51736b86eb690fa5698c83456dcfe6b66344",
-        "message": "feat: add deterministic secure fallbacks for JWT_SECRET and DATA_ENCRYPTION_KEY in production (BALI-125, BALI-139)",
+        "sha": "4eb7270",
+        "full_sha": "4eb72707b6fc9d2f283b31008ac27b1784f904e7",
+        "message": "fix(ui): wire real metrics/dashboard data and purge hardcoded fallbacks (BALI-340) (#7)",
         "author": "TheBigBad31",
-        "date": "2026-10-31T20:46:11Z",
-        "url": "https://github.com/TheBigBad31/VitalTrack/commit/157b51736b86eb690fa5698c83456dcfe6b66344"
+        "date": "2026-12-06T08:56:48Z",
+        "url": "https://github.com/TheBigBad31/VitalTrack/commit/4eb72707b6fc9d2f283b31008ac27b1784f904e7"
       },
       {
-        "sha": "5ecd357",
-        "full_sha": "5ecd357171082ac8dbe84f66100104278ecd679d",
-        "message": "feat: implement reusable GitHub Actions workflows and update ci.yml for VitalTrack CI/CD",
+        "sha": "107a6e4",
+        "full_sha": "107a6e45a325b01300b8c19f4b30a62eba8bbd1a",
+        "message": "fix(db): BALI-339 NULL vs 0.0, filtrage demo, migration colonnes fantomes et backup 11/11 (#6)",
         "author": "TheBigBad31",
-        "date": "2026-10-31T16:40:51Z",
-        "url": "https://github.com/TheBigBad31/VitalTrack/commit/5ecd357171082ac8dbe84f66100104278ecd679d"
+        "date": "2026-12-06T08:56:44Z",
+        "url": "https://github.com/TheBigBad31/VitalTrack/commit/107a6e45a325b01300b8c19f4b30a62eba8bbd1a"
       },
       {
-        "sha": "75a1120",
-        "full_sha": "75a1120a808eeea9c75690003e1172e1e7a9be51",
-        "message": "fix(quality): journaliser et cibler les except Exception silencieux (BALI-128)",
+        "sha": "0257acb",
+        "full_sha": "0257acb5c16211d82a40f027f3d967d85d8b276b",
+        "message": "fix(BALI-338): remove IoT/Android fake fallbacks, fix Withings, Recovery Score & Data Map (#4)",
         "author": "TheBigBad31",
-        "date": "2026-10-31T16:38:10Z",
-        "url": "https://github.com/TheBigBad31/VitalTrack/commit/75a1120a808eeea9c75690003e1172e1e7a9be51"
+        "date": "2026-12-06T08:56:38Z",
+        "url": "https://github.com/TheBigBad31/VitalTrack/commit/0257acb5c16211d82a40f027f3d967d85d8b276b"
       },
       {
-        "sha": "00bbcca",
-        "full_sha": "00bbcca4e711d4072df748d58ac5b1a416c01ba6",
-        "message": "fix(security): durcir le hachage des mots de passe PBKDF2 600k et prehash bcrypt SHA256 (BALI-129)",
+        "sha": "c01e857",
+        "full_sha": "c01e85707d5dd9dcd42e1006b488d0809d2e8f3f",
+        "message": "fix(nutrition): remove silent demo fallbacks, fix barcode/macros/plateau (BALI-344) (#3)",
         "author": "TheBigBad31",
-        "date": "2026-10-31T16:35:37Z",
-        "url": "https://github.com/TheBigBad31/VitalTrack/commit/00bbcca4e711d4072df748d58ac5b1a416c01ba6"
+        "date": "2026-12-06T08:56:34Z",
+        "url": "https://github.com/TheBigBad31/VitalTrack/commit/c01e85707d5dd9dcd42e1006b488d0809d2e8f3f"
       }
     ]
   },
@@ -468,6 +476,123 @@ DEFAULT_APPS_CATALOG: List[Dict[str, Any]] = [
         "author": "TheBigBad31",
         "date": "2026-10-24T10:45:00Z",
         "url": "https://github.com/TheBigBad31/EpicyclesLab/commit/9faeb08165a79cabaa12757dcffa8493e9467756"
+      }
+    ]
+  },
+  {
+    "id": "planifgantt",
+    "name": "Planif — Planning Gantt",
+    "tagline": "Planning Gantt hebdomadaire interactif & gestion de tâches",
+    "description": "Application web de planification de projet en diagramme de Gantt hebdomadaire. Créez, organisez et ajustez vos tâches, jalons et dépendances avec une interface moderne et réactive développée en React 19, TypeScript, Vite 7 et Tailwind CSS v4.",
+    "category": "Productivité & Gestion",
+    "icon": "calendar",
+    "color": "indigo",
+    "vercel_url": "https://planif-gantt.vercel.app",
+    "github_url": "https://github.com/TheBigBad31/PlanifGantt",
+    "is_private": True,
+    "language": "TypeScript",
+    "stack": [
+      "React 19",
+      "TypeScript",
+      "Vite 7",
+      "Tailwind CSS v4",
+      "Vercel"
+    ],
+    "features": [
+      "Vue diagramme de Gantt hebdomadaire interactive et claire",
+      "Création, édition et réorganisation rapide des tâches et jalons",
+      "Interface responsive moderne propulsée par React 19 et Tailwind CSS v4",
+      "Build ultra-rapide Vite 7 et déploiement continu sur Vercel"
+    ],
+    "latest_summary": "Mise en production initiale sur Vercel de Planif — Planning Gantt (React 19, TypeScript, Vite 7, Tailwind CSS v4).",
+    "last_updated": "2026-12-06T08:44:27Z",
+    "commits": [
+      {
+        "sha": "1d1ddd5",
+        "full_sha": "1d1ddd5430b128afecde33975aa287e65cbf53a1",
+        "message": "Initial commit: Planif — Planning Gantt (React 19, TypeScript, Vite 7, Tailwind CSS v4)",
+        "author": "TheBigBad31",
+        "date": "2026-12-06T08:44:27Z",
+        "url": "https://github.com/TheBigBad31/PlanifGantt/commit/1d1ddd5430b128afecde33975aa287e65cbf53a1"
+      }
+    ]
+  },
+  {
+    "id": "bullethellloot",
+    "name": "Forge Bullet Hell Loot",
+    "tagline": "Rogue-like Bullet Hell & Loot développé sous Godot 4.7 (WebAssembly)",
+    "description": "Jeu d'action rogue-like Bullet Hell jouable directement dans le navigateur (export Web HTML5/WASM Godot 4.7). Affrontez des vagues d'ennemis avec un moteur de projectiles haute performance, un rendu shader SDF, un arbre de talents modulaire et la Forge des Âmes.",
+    "category": "Jeux & Arcade",
+    "icon": "flame",
+    "color": "amber",
+    "vercel_url": "https://bullet-hell-loot.vercel.app",
+    "github_url": "https://github.com/TheBigBad31/BulletHellLoot",
+    "is_private": True,
+    "language": "GDScript",
+    "stack": [
+      "Godot 4.7",
+      "GDScript",
+      "HTML5 / WebAssembly",
+      "GL Compatibility",
+      "SDF Shaders",
+      "Vercel"
+    ],
+    "features": [
+      "Export Web HTML5/WebAssembly jouable en 1 clic directement dans le navigateur",
+      "Moteur de projectiles haute performance (DOD) et rendu personnalisé par shaders SDF",
+      "Arbre de talents modulaire, Forge des Âmes et sauvegarde persistante JSON",
+      "Effets de juiciness avancés : screen shake, hit flashes et plus de 25 effets sonores"
+    ],
+    "latest_summary": "Export Web HTML5/WASM Godot 4.7, configuration Vercel dédiée et déploiement en production.",
+    "last_updated": "2026-12-06T09:07:23Z",
+    "commits": [
+      {
+        "sha": "28698a9",
+        "full_sha": "28698a93ef4d45ae9f976046660619e8508a5535",
+        "message": "chore(devops): add Godot 4.7 Web export preset and Vercel config",
+        "author": "TheBigBad31",
+        "date": "2026-12-06T09:07:23Z",
+        "url": "https://github.com/TheBigBad31/BulletHellLoot/commit/28698a93ef4d45ae9f976046660619e8508a5535"
+      },
+      {
+        "sha": "d36f7b4",
+        "full_sha": "d36f7b4a114c21f3f30e0e8166096de1400256b0",
+        "message": "feat: implement high-performance DOD projectile manager and custom SDF shader renderer",
+        "author": "TheBigBad31",
+        "date": "2026-09-07T07:36:35Z",
+        "url": "https://github.com/TheBigBad31/BulletHellLoot/commit/d36f7b4a114c21f3f30e0e8166096de1400256b0"
+      },
+      {
+        "sha": "9549859",
+        "full_sha": "9549859eb9dfffc9d0ed813b1ce55f4cb20f7419",
+        "message": "fix(core): remove duplicate take_damage in Player.gd and track script uids",
+        "author": "TheBigBad31",
+        "date": "2026-09-03T15:14:15Z",
+        "url": "https://github.com/TheBigBad31/BulletHellLoot/commit/9549859eb9dfffc9d0ed813b1ce55f4cb20f7419"
+      },
+      {
+        "sha": "ca4bb43",
+        "full_sha": "ca4bb437a2f2bd4b840fe586f5086d0b6a9cb716",
+        "message": "feat(meta): phase 4 - persistent JSON save, massive modular talent tree, Forge of Souls menu, and run summary screen",
+        "author": "TheBigBad31",
+        "date": "2026-09-03T06:12:45Z",
+        "url": "https://github.com/TheBigBad31/BulletHellLoot/commit/ca4bb437a2f2bd4b840fe586f5086d0b6a9cb716"
+      },
+      {
+        "sha": "56423ba",
+        "full_sha": "56423ba22bf29ca87f2adef124c208bcdfb26f28",
+        "message": "feat(juiciness): phase 3 - trauma screen shake, all 25+ skill sounds mapped, hit flashes, and punchy impact feedbacks",
+        "author": "TheBigBad31",
+        "date": "2026-09-03T06:00:05Z",
+        "url": "https://github.com/TheBigBad31/BulletHellLoot/commit/56423ba22bf29ca87f2adef124c208bcdfb26f28"
+      },
+      {
+        "sha": "93e7fa0",
+        "full_sha": "93e7fa093e0286716eaaec5a5818ad87e22cbb4c",
+        "message": "feat(core-loop): phase 2 - level up system with 3-card upgrade screen, merchant shop and rest shrine",
+        "author": "TheBigBad31",
+        "date": "2026-09-02T19:31:38Z",
+        "url": "https://github.com/TheBigBad31/BulletHellLoot/commit/93e7fa093e0286716eaaec5a5818ad87e22cbb4c"
       }
     ]
   }
