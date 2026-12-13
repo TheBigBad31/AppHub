@@ -1059,6 +1059,54 @@
                 "url": "https://github.com/TheBigBad31/BulletHellLoot/commit/93e7fa093e0286716eaaec5a5818ad87e22cbb4c"
             }
         ]
+    },
+    {
+        "id": "teamvote",
+        "name": "TeamVote",
+        "tagline": "Application web de vote configurable en français (Condorcet, Préférence ordonnée, Majoritaire à 2 tours)",
+        "description": "Application web de vote configurable en français : méthodes de scrutin Condorcet (duels), préférence ordonnée (éliminations successives) et majoritaire à deux tours, avec authentification par rôles (admin/voter), workflow de scrutin (draft → open → runoff → closed → published) et résultats détaillés.",
+        "category": "Productivité & Gestion",
+        "icon": "vote",
+        "color": "indigo",
+        "vercel_url": "https://teamvote-kohl.vercel.app",
+        "github_url": "https://github.com/TheBigBad31/TeamVote",
+        "is_private": true,
+        "language": "TypeScript",
+        "stack": [
+            "Next.js 16",
+            "React 19",
+            "TypeScript",
+            "Tailwind CSS v4",
+            "PostgreSQL Neon",
+            "Drizzle ORM"
+        ],
+        "features": [
+            "3 méthodes de scrutin : Condorcet (duels), Préférence ordonnée et Majoritaire à deux tours",
+            "Workflow complet de scrutin : draft → open → runoff → closed → published",
+            "Authentification par rôles (admin / voter) avec sessions sécurisées (SHA-256) et rate-limiting",
+            "Base PostgreSQL Neon avec Drizzle ORM et transactions multi-tables",
+            "Headers HTTP de sécurité renforcés (CSP, X-Frame-Options, nosniff) et mode démo configurable"
+        ],
+        "latest_summary": "Durcissement sécurité pré-prod (BALI-374..379) : mode démo conditionnel, hash SHA-256 des sessions, scrypt async + rate-limiting, headers HTTP, transactions DB et agrégation SQL.",
+        "last_updated": "2026-12-13T20:30:04Z",
+        "commits": [
+            {
+                "sha": "6fecb7e",
+                "full_sha": "6fecb7ec99b801e9419acb816ddb17ffd48d60ac",
+                "message": "security(auth): async scrypt, dummy timing check, and sliding-window rate limit (BALI-376)",
+                "author": "TheBigBad31",
+                "date": "2026-12-13T20:30:04Z",
+                "url": "https://github.com/TheBigBad31/TeamVote/commit/6fecb7ec99b801e9419acb816ddb17ffd48d60ac"
+            },
+            {
+                "sha": "24ab3f1",
+                "full_sha": "24ab3f1c4a0821befc8639f1f9150b2cdb49be1f",
+                "message": "fix(db): wrap multi-table mutations in transactions and handle PG 23505",
+                "author": "TheBigBad31",
+                "date": "2026-12-13T20:26:44Z",
+                "url": "https://github.com/TheBigBad31/TeamVote/commit/24ab3f1c4a0821befc8639f1f9150b2cdb49be1f"
+            }
+        ]
     }
 ];
 

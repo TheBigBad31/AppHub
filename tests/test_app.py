@@ -99,4 +99,5 @@ def test_fallback_when_apps_json_missing(monkeypatch, tmp_path):
     assert "epicycleslab" in app_ids
     assert "planifgantt" in app_ids
     assert "bullethellloot" in app_ids
+    assert "teamvote" in app_ids
 
